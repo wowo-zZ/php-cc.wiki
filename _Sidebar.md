@@ -1,1 +1,1 @@
-[text](https://github.com/wowo-zZ/php-cc/wiki/%E6%B5%8B%E8%AF%95%E5%AD%90%E9%A1%B5) 
+[text](https://github.com/wowo-zZ/php-cc/wiki/%E6%B5%8B%E8%AF%95%E5%AD%90%E9%A1%B5) | [text](https://github.com/wowo-zZ/php-cc/wiki/%E6%B5%8B%E8%AF%95%E5%AD%90%E9%A1%B5)  
